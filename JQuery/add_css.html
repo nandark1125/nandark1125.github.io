@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p class="day">Today  is Saturday. </p>
+    <button id="add_css">Add Css</button>
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+
+            $("#add_css").click(function(){
+                $('.day').css({
+                    'background-color': 'black',
+                    'color': 'white'
+                })
+            })
+        })
+
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <p id="my-class">Welcome to my class.</p>
+
+    <input type="text" name="" id="name">
+
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#my-class').mouseover(function(){
+                $(this).css({
+                    'background-color': 'blue',
+                    'color': 'white',
+                    'max-width': '250px',
+                    'padding': '50px 0',
+                    'text-align': 'center'
+                })
+
+            })
+
+            $('#my-class').mouseout(function(){
+                $(this).css({
+                    'background-color': 'green' 
+                })
+            })
+
+            $('#name').focus(function(){
+                $(this).css({
+                    'background-color': 'brown',
+                    'color': 'white'
+                })
+            })
+
+        $('#name').blur(function(){
+
+             $(this).css({
+                    'background-color': 'white',
+                    'color': 'black'
+                })
+
+        })
+        })
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Student Regisition</h1>
+    <div id="add-student">
+        <h3>Add New Student</h3>
+        <label for="name">Name</label>
+        <input type="text" name="" id="name">
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" name="" id="email">
+        <br><br>
+
+        <label for="phone">Phone No</label>
+        <input type="number" name="" id="phone">
+        <br><br>
+
+        <label for="year">Year</label>
+        <select name="" id="year">
+            <option value="">Choose Your Year</option>
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+        </select>
+        <br> <br>
+        <button id="add">Add Student</button>
+
+    </div>
+
+    <script src="jquery-4.1.0.min.js"></script>
+
+    <script>
+        $(document).ready(function(){
+
+            $('#add').click(function(){
+
+                let name = $('#name').val();
+                let email = $('#email').val();
+                let phone = $('#phone').val();
+                let year = $('#year').val();
+                console.log(name,email,phone,year);
+                
+                
+                let student = {
+                    name: name,
+                    email: email,
+                    phone: phone,
+                    year: year
+                }
+                console.log(student);
+
+                let studentData = localStorage.getItem('MyStudents');
+                console.log(studentData);
+
+                let studentArray;
+
+                if(studentData === null){
+                    studentArray = [];
+                } else{
+                    studentArray = JSON.parse(studentData);
+                }
+
+                studentArray.push(student);
+                console.log(studentArray);
+
+                //JSON.stringify()
+                //javascript value => JSON string
+
+                let studentString = JSON.stringify(studentArray);
+                console.log(studentString);
+
+                localStorage.setItem('MyStudents',studentString);
+                
+                
+                
+            })
+
+        })
+    </script>
+    
+</body>
+</html>

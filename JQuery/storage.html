@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    Name: <input type="text" name="" id="name">
+    Age: <input type="number" name="" id="age">
+
+    <button id="add">Add</button>
+    <button id="get">Get</button>
+    <h3>User List</h3>
+    <table border="1" cellspacing ="0" cellpadding="25">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+    </table>
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#add').click(function(){
+                let name = $('#name').val();
+                let age = $('#age').val();
+                console.log(name,age);
+
+                let user = {
+                    userName : name,
+                    userAge : age
+                }
+                console.log(user);
+
+                //JSON -> Javascript Object Notation
+
+                let userString = JSON.stringify(user);
+                console.log(userString);
+
+                localStorage.setItem("userLists",userString)
+             
+            })
+
+            $('#get').click(function(){
+                let userString = localStorage.getItem("userLists");
+                console.log("user string", userString);
+
+                if(userString){
+                    let userObj = JSON.parse(userString);
+                    console.log(userObj);
+                    console.log(userObj.userName);
+                    let data = `<tr>
+                        <td>${userObj.userName}</td>
+                        <td>${userObj.userAge}</td>
+                        </tr>`
+
+                        $('tbody').html(data);
+                    
+                    
+                }
+                
+            })
+        })
+    </script>
+    
+</body>
+</html>

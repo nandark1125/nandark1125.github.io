@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint aliquid ad quam in pariatur ducimus. Accusamus doloremque neque excepturi placeat similique soluta natus ipsum quis culpa modi eos sit eligendi, cupiditate distinctio enim blanditiis unde magnam reprehenderit perferendis consequatur, earum alias et suscipit. Sapiente, blanditiis necessitatibus inventore rem recusandae optio dolorem aliquam autem ipsa corporis, expedita architecto molestiae quam magnam consequuntur. Dignissimos earum culpa, maiores eligendi animi qui necessitatibus ipsum iure, est repudiandae deserunt placeat tempore minus fuga soluta labore unde quam! Quod adipisci numquam deleniti beatae delectus non aspernatur eos laboriosam quam eius, pariatur provident consectetur. Odit, doloremque distinctio?</p>
+
+    <button id="hide">Hide</button>
+    <button id="show">Show</button>
+    <button id="toggle">Toggle</button>
+    <button id="fade_out">Fade Out</button>
+    <button id="fade_in">Fade In</button>
+    <button id="fade_toggle">Fade Toggle</button>
+    <button id="fade_to">Fade To</button>
+    
+
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+
+            $('#hide').click(function(){
+                $('p').hide(2000);
+            })
+
+            $('#show').click(function(){
+                $('p').show('slow');
+            })
+
+            $('#toggle').click(function(){
+                $('p').toggle(1000);
+            })
+
+            $('#fade_out').click(function(){
+                $('p').fadeOut(3000);
+            })
+
+            $('#fade_in').click(function(){
+                $('p').fadeIn(3000);
+            })
+
+            $('#fade_toggle').click(function(){
+                $('p').fadeToggle(3000);
+            })
+
+            $('#fade_to').click(function(){
+                $('p').fadeTo(2000, 0.1);
+            })
+
+
+
+        })
+
+    </script>
+</body>
+</html>

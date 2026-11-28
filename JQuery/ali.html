@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    Number:: <input type="number" name="" id="num">
+    <button id="calculate">Calculate</button>
+
+    <table>
+        <tbody id="tbody"></tbody>
+    </table>
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $('#calculate').click(function(){
+                let num = $('#num').val();
+                console.log(num);
+
+                let number = Number(num);
+                console.log(number);
+
+                let data = '';
+
+                for (let i = 1; i<=12; i++){
+                    let result = number * i;
+                    console.log(result);
+
+                    data += `<tr>
+                        <td> ${number} * ${i}</td>
+                        <td> = </td>
+                        <td> ${result} </td>
+                        </tr>`;
+                    
+                }
+
+                $('#tbody').html(data);
+                
+                
+            })
+        })
+    </script>
+    
+</body>
+</html>

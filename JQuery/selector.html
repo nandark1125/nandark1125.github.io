@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>JQuery is fanny!</h1>
+    <button id="click">Click</button>
+    <p id="p_id">This is p id</p>
+    <p id="p_select">This is p select</p>
+    <p class="p_class">This is p class 1</p>
+    <p class="p_class">This is p class 2</p>
+
+
+    <script src="jquery-4.1.0.min.js"></script>
+    <script>
+
+        $(document).ready(function(){
+
+            $("#click").click(function(){
+                $('p').hide(function(){
+                    alert("p element is hided");
+                })
+            })
+
+           
+
+        $('#p_id').click(function(){
+            $('.p_class').hide();
+        })
+
+        $('#p_select').click(function(){
+            $(this).hide();
+            
+        })
+            
+        })
+        
+    </script>
+    
+
+</body>
+</html>
