@@ -33,10 +33,58 @@
 
     </div>
 
+     <div id="upd-student">
+        <h3>Update Student</h3>
+        <input type="hidden" name="" id="upd-index">
+        <label for="name">Name</label>
+        <input type="text" name="" id="upd-name">
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" name="" id="upd-email">
+        <br><br>
+
+        <label for="phone">Phone No</label>
+        <input type="text" name="" id="upd-phone">
+        <br><br>
+
+        <label for="year">Year</label>
+        <select name="" id="upd-year">
+            <option value="">Choose Your Year</option>
+            <option value="first">First Year</option>
+            <option value="second">Second Year</option>
+            <option value="third">Third Year</option>
+        </select>
+        <br> <br>
+        <button id="upd">Update Student</button>
+
+    </div>
+
+
+    <h3>Student Lists</h3>
+    <table border="1" cellspacing="0" cellpadding="25"> 
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Year</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+
     <script src="jquery-4.1.0.min.js"></script>
 
     <script>
         $(document).ready(function(){
+          
+            $('#upd-student').hide();
+
 
             $('#add').click(function(){
 
@@ -76,10 +124,128 @@
                 console.log(studentString);
 
                 localStorage.setItem('MyStudents',studentString);
+
+                getData();
+                
+
+        })
+
+        getData();
+        function getData(){
+            let studentData = localStorage.getItem('MyStudents');
+            if(studentData){
+                let studentArray = JSON.parse(studentData);
+                console.log(studentArray);
+
+                let j = 1;
+                let data = '';
+                $.each(studentArray, function(i,v){
+                    console.log(i);
+                    console.log(v);
+                    console.log(v.name);
+
+                    let name = v.name;
+                    let email = v.email;
+                    let phone = v.phone;
+                    let year = v.year;
+
+                    console.log(name,email,phone,year);
+
+                    data += `<tr>
+                        <td>${j++}</td>
+                        <td>${name}</td>
+                        <td>${email}</td>
+                        <td>${phone}</td>
+                        <td>${year}</td>
+                        <td>
+                            <button class="delete" data-index="${i}" >Delete</button>
+                            <button class="edit" data-index="${i}" data-name="${name}" data-email="${email}" data-phone="${phone}" data-year="${year}" >Edit</button>
+                            </td>
+                        </tr>`;
+                    
+                })
+                console.log(data);
+                $('#tbody').html(data)
                 
                 
+            }
+        }
+
+        $('#tbody').on('click','.delete',function(){
+            let index = $(this).data('index');
+
+            let studentData = localStorage.getItem('MyStudents');
+            if(studentData) {
+                let ans = confirm("Are you sure delete");
+                console.log(ans);
+                if(ans){
+                    let studentArray = JSON.parse(studentData);
+
+                    studentArray.splice(index,1);
+                     // splice(0 khan ka sa delete,delete amount=1 ka sa)
+
+                    let studentString = JSON.stringify(studentArray);
+                    localStorage.setItem('MyStudents',studentString);
+
+                    getData();
+                }
                 
-            })
+            }
+        })
+
+        $('#tbody').on('click','.edit', function(){
+            $('#add-student').hide();
+            $('#upd-student').show();
+
+            let updIndex = $(this).data('index');
+            let updName = $(this).data('name');
+            let updEmail = $(this).data('email');
+            let updPhone = $(this).data('phone');
+            let updYear = $(this).data('year');
+
+            console.log(updIndex,updName,updEmail,updPhone,updYear);
+
+            $('#upd-index').val(updIndex);
+            $('#upd-name').val(updName);
+            $('#upd-email').val(updEmail);
+            $('#upd-phone').val(updPhone);
+            $('#upd-year').val(updYear);
+            
+        
+        })
+
+        $('#upd').click(function(){
+
+            let index = $('#upd-index').val();
+            let name = $('#upd-name').val();
+            let email = $('#upd-email').val();
+            let phone = $('#upd-phone').val();
+            let year = $('#upd-year').val();
+
+            console.log(index,name,email,phone,year);
+
+            let studentData = localStorage.getItem('MyStudents');
+            if(studentData){
+                let studentArray = JSON.parse(studentData);
+
+                console.log(studentArray[index].name);
+
+                studentArray[index].name = name;
+                studentArray[index].email = email;
+                studentArray[index].phone = phone;
+                studentArray[index].year = year;
+
+                let studentString = JSON.stringify(studentArray);
+                localStorage.setItem('MyStudents',studentString);
+
+                $('#add-student').show();
+                $('#upd-student').hide();
+
+                getData();
+                
+            }
+            
+        })
 
         })
     </script>
