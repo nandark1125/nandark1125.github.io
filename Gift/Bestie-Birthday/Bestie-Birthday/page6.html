@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Final Surprise 🎂</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="page-shell">
+    <section class="glass-card text-center">
+      <p class="eyebrow">The final chapter · Made just for you</p>
+      <h1 class="section-title">Make a wish! 🌙</h1>
+      <p class="lead-copy">Tap the candle to blow it out and make your birthday wish.</p>
+      <div class="cake-stage">
+        <div class="candle" id="candle" role="button" tabindex="0" aria-label="Blow out the candle">
+          <span class="flame"></span>
+        </div>
+        <div class="cake-top"></div>
+        <div class="cake-bottom"></div>
+        <div class="cake-plate"></div>
+      </div>
+      <p id="wishMessage" class="wish-message">Your wish is waiting… 💜</p>
+      <button id="finalCelebrate" class="btn dreamy-btn">One last celebration 🎉</button>
+
+      <div id="finalMessage" class="final-message" style="display:none">
+        <div class="big-emoji">💜✨🎂</div>
+        <h2>Happy Birthday, Bestie!</h2>
+        <p>May your days be bright, your heart be light, and your dreams find their way to you. Thank you for being you. Here's to another beautiful year!</p>
+        <p class="script-heading">Our friendship, always. 🫶</p>
+      </div>
+
+      <div class="music-controls mt-4">
+        <button id="musicToggle" class="btn music-btn">▶ Play birthday music</button>
+        <audio id="birthdayAudio" src="music/birthday-song.mp3" loop></audio>
+        <p class="tiny-note">Add an audio file named birthday-song.mp3 to the music folder.</p>
+      </div>
+      <div class="page-nav">
+        <a class="text-link" href="page5.html">← Back</a>
+        <a class="btn dreamy-btn" href="index.html">Start again ↺</a>
+      </div>
+    </section>
+  </main>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Mystery Gift 💝</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <main class="page-shell">
+    <section class="glass-card text-center">
+      <p class="eyebrow">Chapter 02 · A little mystery</p>
+      <h1 class="section-title">A gift for you</h1>
+      <p class="lead-copy">I wrapped a little happiness just for you.</p>
+      <button id="giftBox" class="gift-box" aria-label="Open the gift">🎁</button>
+      <p class="hint-text">Tap the gift box to open it</p>
+      <div id="giftReveal" class="reveal-panel" style="display:none">
+        <div class="big-emoji">💜</div>
+        <h2>Surprise, Bestie!</h2>
+        <p>This gift is filled with smiles, warm wishes, and a reminder that you are appreciated.</p>
+        <button id="celebrateBtn" class="btn dreamy-btn">Celebrate! 🎉</button>
+      </div>
+      <div class="page-nav">
+        <a class="text-link" href="index.html">← Back</a>
+        <a class="btn dreamy-btn" href="page3.html">Next page →</a>
+      </div>
+    </section>
+  </main>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

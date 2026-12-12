@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Gift For You</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      color: #754b58;
+      min-height: 100vh
+    }
+
+    .page {
+      display: none;
+      min-height: 100vh;
+      padding: 30px 20px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center
+    }
+
+    .page.active {
+      display: flex;
+      animation: fade .6s ease
+    }
+
+    @keyframes fade {
+      from {
+        opacity: 0;
+        transform: translateY(15px)
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    h1 {
+      font-size: clamp(28px, 6vw, 42px);
+      margin-bottom: 15px
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8
+    }
+
+    .gift-box {
+      font-size: 100px;
+      cursor: pointer;
+      margin: 25px 0;
+      transition: .3s;
+      animation: bounce 1.5s infinite
+    }
+
+    .gift-box:hover {
+      transform: scale(1.15)
+    }
+
+    @keyframes bounce {
+
+      0%,
+      100% {
+        translate: 0 0
+      }
+
+      50% {
+        translate: 0 -12px
+      }
+    }
+
+    .teddy {
+      font-size: 120px;
+      margin: 20px 0
+    }
+
+    .message {
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      max-width: 400px;
+      width: 100%;
+      margin: 15px auto;
+      box-shadow: 0 5px 20px #e8b8c5
+    }
+
+    .food-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      width: 100%;
+      max-width: 420px;
+      margin: 25px auto
+    }
+
+    .food-box {
+      background: white;
+      border: 2px solid #f6cbd6;
+      padding: 20px 10px;
+      border-radius: 18px;
+      cursor: pointer;
+      transition: .3s
+    }
+
+    .food-box:hover {
+      transform: translateY(-5px);
+      background: #ffe2eb
+    }
+
+    .food-box span {
+      font-size: 38px;
+      display: block;
+      margin-bottom: 8px
+    }
+
+    .food-message {
+      display: none;
+      background: white;
+      padding: 18px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 400px;
+      margin: 10px auto
+    }
+
+    .next-btn {
+      background: #d98da5;
+      color: white;
+      border: 0;
+      padding: 13px 30px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: .3s
+    }
+
+    .next-btn:hover {
+      background: #bd6f8b
+    }
+
+    @media(max-width:480px) {
+      .page {
+        padding: 25px 15px
+      }
+
+      .gift-box {
+        font-size: 85px
+      }
+
+      .teddy {
+        font-size: 100px
+      }
+
+      .food-container {
+        gap: 10px
+      }
+
+      .food-box {
+        padding: 18px 8px
+      }
+
+      p {
+        font-size: 15px
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <section class="page active" id="page1">
+    <h1>Gift For You🎀</h1>
+    <p>I have a little something for you.</p>
+    <div class="gift-box" onclick="nextPage(2)" role="button" tabindex="0" aria-label="Open gift"
+      onkeydown="if(event.key==='Enter'||event.key===' ')nextPage(2)">🎁</div>
+    <p>Tap the gift box to open it ♡</p>
+  </section>
+
+  <section class="page" id="page2">
+    <h1>Hello! ♡</h1>
+    <div class="teddy"> <img src="../photo.jpg" alt="">
+    </div>
+    <div class="message">
+      <h2>Hello...My Dear💗</h2>
+      <p>ငါ့ကို မုန့်တွေအများကြီး ဝယ်ကျွေးနော်<br>Heee" 🤭
+      </p>
+    </div>
+    <button class="next-btn" onclick="nextPage(3)">Next Page →</button>
+  </section>
+
+  <section class="page" id="page3">
+    <h1>Nandar's Favorite Foods</h1>
+    <p>သေချာမှတ်ထားနော် 🤓</p>
+    <div class="food-container">
+      <button class="food-box" onclick="showFood('Puci Cake 🍕')"><span>🍕</span>Puci Cake</button>
+      <button class="food-box" onclick="showFood('Burger 🍔')"><span>🍔</span>Burger</button>
+      <button class="food-box" onclick="showFood('Ice Cream 🍦')"><span>🍦</span>Ice Cream</button>
+      <button class="food-box" onclick="showFood('Fried Chicken 🍗')"><span>🍗</span>Chicken</button>
+       <button class="food-box" onclick="showFood('Hotpot 🍲 ')"><span>🍲</span>Hotpot</button>
+       <button class="food-box" onclick="showFood('ပြောင်းဖူး 🌽  ')"><span>🌽</span>ပြောင်းဖူး</button>
+       <button class="food-box" onclick="showFood('မုန့်ဟင်းခါး 🥘  ')"><span>🥘</span>မုန့်ဟင်းခါး</button>
+       <button class="food-box" onclick="showFood('မာလာမောက်ချိုက် 🍲  ')"><span>🍲</span>မာလာမောက်ချိုက်</button>
+       <button class="food-box" onclick="showFood('coffee ☕  ')"><span>☕</span>coffee</button>
+       <button class="food-box" onclick="showFood('alcohol 🍾  ')"><span>🍾</span>alcohol</button>
+       
+
+    </div>
+    <div class="food-message" id="foodMessage" aria-live="polite">
+      <h3 id="foodTitle"></h3>
+      <p id="foodText">Yummy! That's delicious! 💕</p>
+    </div>
+  </section>
+
+  <script>
+    function nextPage(pageNumber) {
+      document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+      document.getElementById('page' + pageNumber).classList.add('active');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    function showFood(foodName) {
+      document.getElementById('foodMessage').style.display = 'block';
+      document.getElementById('foodTitle').innerText = foodName;
+      document.getElementById('foodText').innerText = "Yummy! That's delicious! 💗";
+    }
+  </script>
+</body>
+
+</html>
