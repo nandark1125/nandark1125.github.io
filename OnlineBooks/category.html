@@ -1,0 +1,2513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Reading Corner</title>
+
+    <link rel="icon" href="images/logo1.png">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+    <!-- icon -->
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <script src="fontawesome/js/all.min.js"></script>
+
+
+    <!-- categories -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+
+    <!-- partner plugin -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+
+
+</head>
+
+<body>
+    <!-- start Nav Bar -->
+
+    <nav class="navbar lg:navbar-expand bg-1 bg_color navbar_size sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo1.png" alt class="logo fluid ms-12">
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarDrawer">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">
+                        Reading Corner
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav lg:ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover page_active" aria-current="page"
+                                href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page"
+                                href="./index.html#libary">Library</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="category.html">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./review.html">Book Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+    <!-- end Nav Bar -->
+
+    <!-- start category -->
+
+    <div class="container my-5" id="category">
+
+        <h2 class="">Our Categories</h2>
+        <hr class="category_hr mb-5">
+
+        <div class="category-menu mb-4">
+            <button class="btn btn-dark active" data-filter="all">All</button>
+
+            <button class="btn btn-outline-dark" data-filter="romance">Romance</button>
+
+            <button class="btn btn-outline-dark" data-filter="fiction">Fiction</button>
+
+            <button class="btn btn-outline-dark" data-filter="self">Self Development</button>
+
+            <button class="btn btn-outline-dark" data-filter="history">History</button>
+
+            <button class="btn btn-outline-dark" data-filter="fantasy">Fantasy</button>
+
+            <button class="btn btn-outline-dark" data-filter="poetry">Poetry</button>
+        </div>
+
+        <div class="container my-6 ">
+            <div class="row row-cols-2 md:row-cols-3 lg:row-cols-6 gap-5">
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/latkyanlayoung.jpg" class="img-fluid mb-5">
+
+                    <!-- လက်ကျန်လရောင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1WDzLNfoHEF_iyLdHgjLdykIQs5O0dQ8R/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1WDzLNfoHEF_iyLdHgjLdykIQs5O0dQ8R"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mg'sngweoo.jpg" class="img-fluid mb-5">
+
+                    <!-- မောင့်နွေဦး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1L2ySVW66AnSg_RTKXTW3bACE4uclUwbi/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1L2ySVW66AnSg_RTKXTW3bACE4uclUwbi"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mgkopywmapyachinbuu.jpg" class="img-fluid mb-5">
+
+                    <!-- မောင့်ကို ပြောမပြချင်ဘူး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1LSv0yWDnEYcdQQ0C6lImgvWk5JRkzl37/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1LSv0yWDnEYcdQQ0C6lImgvWk5JRkzl37"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/ganawinachitcity.jpg" class="img-fluid mb-5">
+
+                    <!-- ဂန္တဝင်အချစ်မြိုတော် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/12TuASugsl0PdD0w78gq_UW4T9cAhxYIK/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=12TuASugsl0PdD0w78gq_UW4T9cAhxYIK"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/achitsotrkyonae.jpg" class="img-fluid mb-5">
+
+                    <!-- အချစ်ဆိုတာ ကြိုးနဲ့သီဖိုမလိုတဲ့ပန်းလေးတွေ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1PJBVGuXuU6kps19kYvQ9ZgxQfoZ--RhG/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1PJBVGuXuU6kps19kYvQ9ZgxQfoZ--RhG"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/toako.jpg" class="img-fluid mb-5">
+
+                    <!-- အကိုသို -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1uGpftSH61-tMSB2m0pYvfAw0DHYFn6pP/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1uGpftSH61-tMSB2m0pYvfAw0DHYFn6pP"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/alwansai.jpg" class="img-fluid mb-5">
+
+                    <!-- အလွမ်းဆိုင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1cVD_88pV3LgyGNPsjkJICGqRj_saWu7s/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1cVD_88pV3LgyGNPsjkJICGqRj_saWu7s"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/palyi.jpg" class="img-fluid mb-5">
+
+                    <!-- ပယ်ရီ ပယ်ရီ ချစ်ကန်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1ihjn9YftgYJ6FgWW_AyZuPzpUENvvErG/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=1ihjn9YftgYJ6FgWW_AyZuPzpUENvvErG"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/womenone.jpg" class="img-fluid mb-5">
+
+                    <!-- မိန်းမတစ်ယောက်ရဲ့ဖွင့်ဟဝန်ခံချက် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1ZUDR-FZ9pm29xPouRXBhQO75tO-v7HcH/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1ZUDR-FZ9pm29xPouRXBhQO75tO-v7HcH"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/lovelywindwomen.jpg" class="img-fluid mb-5">
+
+                    <!-- အချစ်ခံရသောမိန်းမဆိုးများ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1vY-KschxX_893ny_yoEKvbWPtHfEOXaC/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1vY-KschxX_893ny_yoEKvbWPtHfEOXaC"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/ArGaMainMa.jpg" class="img-fluid mb-5">
+
+                    <!-- အာဂမိန်းမ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1LDiEFDuLh1kucrneIEfv89sKso1qFx2-/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1LDiEFDuLh1kucrneIEfv89sKso1qFx2-"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/ihateme.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကျွန်တော်အမုန်းဆုံးကျွန်တော် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1R7q6ueOS4t9mnHlCc1SKPgmKkvYe_WoX/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1R7q6ueOS4t9mnHlCc1SKPgmKkvYe_WoX"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/mgkoko_myanandar.jpg" class="img-fluid mb-5">
+
+                    <!-- မောင်ကိုကိုနှင့်မြနန္ဒာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1jvhVlfo1eslAfU1unVScnzLtBQ9dY24b/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1jvhVlfo1eslAfU1unVScnzLtBQ9dY24b"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/mama.jpg" class="img-fluid mb-5">
+
+                    <!-- မမ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/12U6_ztmD8SLXRF_caeaL8MxK7Y-ycm_2/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=12U6_ztmD8SLXRF_caeaL8MxK7Y-ycm_2"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/goodbyeblack.jpg" class="img-fluid mb-5">
+
+                    <!-- ဂွတ်ဘိုင်ဘလက်ဒီမေ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1hnJYvgFTAWCFkxlCWf0kfkjEjBiP3vV9/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1hnJYvgFTAWCFkxlCWf0kfkjEjBiP3vV9"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/world.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လှပ်၍လွင့်သောကမ္ဘာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1XLyUF_Cnm1zCeA6HC6M7oxWz-_Xh42eS/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1XLyUF_Cnm1zCeA6HC6M7oxWz-_Xh42eS"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/bluesea.jpg" class="img-fluid mb-5">
+
+                    <!-- ပင်လယ်ပြာနှင့်တံငါအို -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1NBM7ph3iZ81VaaxBlyaJYgOThHrM-s-i/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1NBM7ph3iZ81VaaxBlyaJYgOThHrM-s-i"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/yinsaung.jpg" class="img-fluid mb-5">
+
+                    <!-- ရင်ထဲကဆောင်းရာသီ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/13sQ_xIGUqBWBVf-KbcJ-T8YaD3rvLhSh/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=13sQ_xIGUqBWBVf-KbcJ-T8YaD3rvLhSh"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/youngpeople1.jpg" class="img-fluid mb-5">
+
+                    <!-- လူငယ်တစ်ယောက်စိတ်ဓာတ်ကျနေသည် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1wHadV8wBCzQSRFYkqXuDvFSi-9MYoC6W/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1wHadV8wBCzQSRFYkqXuDvFSi-9MYoC6W"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/loststreet.jpg" class="img-fluid mb-5">
+
+                    <!-- ပျောက်သောလမ်းမှာစမ်းတစ်ဝါးဝါး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1ausJDqMy-eW06WpzUJGhqUN7_myW2wod/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1ausJDqMy-eW06WpzUJGhqUN7_myW2wod"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/daung.jpg" class="img-fluid mb-5">
+
+                    <!-- ဒေါင်းယာဉ်ပျံဘုံနဘေးမှာစာရေးလိုထားချင်တယ် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Iak-NZwm7yQlzSybL2JynpMx-C7p6wCr/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Iak-NZwm7yQlzSybL2JynpMx-C7p6wCr"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/dartoung.jpg" class="img-fluid mb-5">
+
+                    <!-- ဓားတောင်ကိုကျော်၍မီးပင်လယ်ကိုဖြတ်မည် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1iAY2nWmohDGxeO6JYZonF8JJbImByiRj/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1iAY2nWmohDGxeO6JYZonF8JJbImByiRj"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/ThePowerofthelady.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ThePoweroftheLady -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/12VVRUCHgNrP3caZjpkVuMo1WZchoqoFD/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=12VVRUCHgNrP3caZjpkVuMo1WZchoqoFD"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/ThinkAndGrowRich.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ThinkandGrowRich -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1JZmdluFl2UaYpKblULcHfgojf0wi6mQH/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1JZmdluFl2UaYpKblULcHfgojf0wi6mQH"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/ihaveme.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ငါ့အတွက်ငါရှိတယ် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1vNPhlEfAhO6jv2uR_aHC7EDZ82gZKVjr/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1vNPhlEfAhO6jv2uR_aHC7EDZ82gZKVjr"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/linkardpachitthu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လင်္ကာဒီပချစ်သူ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1bAmSJYpgAM9LZ7uy-7EjxBic6PGHx-PU/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1bAmSJYpgAM9LZ7uy-7EjxBic6PGHx-PU"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/pyonekan.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ပြုံး၍လည်းကန်တော့ခံတော်မူပါ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Ye0vXPoCVgrZTPwyQa5gsjNHaogCEph6/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Ye0vXPoCVgrZTPwyQa5gsjNHaogCEph6"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/blood.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- သွေး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1sE-6njBg90mhMgCUIrtM5ZWBIBMBMyk9/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1sE-6njBg90mhMgCUIrtM5ZWBIBMBMyk9"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/layyuu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လေရူးသုန်သုန် 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/14fWJxiqj3QMAOUKRVGpkpp4cA0rINsEY/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=14fWJxiqj3QMAOUKRVGpkpp4cA0rINsEY"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/layyuu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လေရူးသုန်သုန် 2 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1i0MJUfFco8N17-4tXZD8wxy9_zxGQJGE/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1i0MJUfFco8N17-4tXZD8wxy9_zxGQJGE"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/motesoema_village.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- မုဆိုးမရွာ  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1cVZxuDEEs_GFx5oAk0b-Ggu_ygoWpu9a/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1cVZxuDEEs_GFx5oAk0b-Ggu_ygoWpu9a"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/akyinthuthi.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- အကြင်သူသည်  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/11Tw-10ZzPTKGMPowk4VktZxqEmkKrL64/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=11Tw-10ZzPTKGMPowk4VktZxqEmkKrL64"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/tawminthamee.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- တောမင်းသမီး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1wr1Ofl8w3qfqrzAwNEVbqnwU1VX-2g0C/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1wr1Ofl8w3qfqrzAwNEVbqnwU1VX-2g0C"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/rosewhite.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- နှင်းဆီဖြူပုံပြင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1vCzuZfj4FtbEL4i0vKk9rmcvi3-wX8JW/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1vCzuZfj4FtbEL4i0vKk9rmcvi3-wX8JW"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mg_men.jpg" class="img-fluid mb-5">
+
+                    <!-- မောင်တိုယောကျာ်းတွေ Juu -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/14Q9KBVoCXqCvRi6toWnKinbAjI2scCsS/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=14Q9KBVoCXqCvRi6toWnKinbAjI2scCsS"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/lwantaymasonesaynae.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လွမ်းတေးမဆုံးစေနဲ့စောသခင် — တက္ကသိုလ်ဘုန်းနိုင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1IEAVtWdci9Hj98jucnjZI0gayfgF3Mmd/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1IEAVtWdci9Hj98jucnjZI0gayfgF3Mmd"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/thattant.jpg" class="img-fluid mb-5">
+
+                    <!-- သက်တံ့တိုဖြင့်ရက်ဖွဲချစ်သူ့ခြုံလွှာ — ဂျူး-->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1cEAY4sXUY0TnmDX-sWwuRklCRJ3uFZ2h/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1cEAY4sXUY0TnmDX-sWwuRklCRJ3uFZ2h"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/ahtettansrr.jpg" class="img-fluid mb-5">
+
+                    <!-- အထက်တန်းစားရေ — ပုညခင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1BVdUqg4p9kCCDIJ0AAYRudNBs-w96g9D/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1BVdUqg4p9kCCDIJ0AAYRudNBs-w96g9D"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/khinkhinpyo.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ခင်ခင်ပျိုရေငါစောင့်ခဲ့တယ် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1iT924Ot3JEYLNedqfEQYvEOkz9pWsvTs/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1iT924Ot3JEYLNedqfEQYvEOkz9pWsvTs"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/ngakyuuloonmi.jpg" class="img-fluid mb-5">
+
+                    <!-- ငါကျူးလွန်မိတဲ့ကံတစ်ပါးဟာမင်းပဲ — မယ်ညို  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1DHsZCQimJKbo9m0jtKUX9bHikji1l84t/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1DHsZCQimJKbo9m0jtKUX9bHikji1l84t"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/nay_yiyi.jpg" class="img-fluid mb-5">
+
+                    <!-- နေရီရီ — ပီမိုးနှင်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Tat0AQ9IJ2vm8pz1Ks8AaAmJSmzAm3v0/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Tat0AQ9IJ2vm8pz1Ks8AaAmJSmzAm3v0"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/nay_nyonyo.jpg" class="img-fluid mb-5">
+
+                    <!-- နေညိုညို  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Jq1en_tTcMG-tvydv-s_Yu48AQslGc6Q/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Jq1en_tTcMG-tvydv-s_Yu48AQslGc6Q"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/patount_lathar.jpg" class="img-fluid mb-5">
+
+                    <!-- ပိတောက်ပွင့်ဆဲလသာဆဲဝယ် —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/13sWwQ3lrIwS2fdz8b0jq11IgijSPFOW1/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=13sWwQ3lrIwS2fdz8b0jq11IgijSPFOW1"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mglife_night.jpg" class="img-fluid mb-5">
+
+                    <!-- မောင့်ဘဝညအလားကွယ် —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1EOZ5keEkS_kEG1X7roXdfw0wwX7SML4f/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1EOZ5keEkS_kEG1X7roXdfw0wwX7SML4f"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/starone_sapalphyu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကြယ်တစ်ပွင့်နှင့်စံပယ်ဖြူ — ပုညခင် —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Joqg06UuEnGd5KBNkEngoj6efwYevoaA/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Joqg06UuEnGd5KBNkEngoj6efwYevoaA"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/chitthawako.jpg" class="img-fluid mb-5">
+
+                    <!-- ချစ်သောအကို1 —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/16uJ8pKzXBV3shC0utXG-YGeQasxHtTGa/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=16uJ8pKzXBV3shC0utXG-YGeQasxHtTGa"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/chitthawako.jpg" class="img-fluid mb-5">
+
+                    <!-- ချစ်သောအကို2 —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1vHr1OYmysYHtdTtxPh77Z3dVaV6WkkEV/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1vHr1OYmysYHtdTtxPh77Z3dVaV6WkkEV"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/awaychit.jpg" class="img-fluid mb-5">
+
+                    <!-- အဝေးချစ် — ပုညခင် —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1EVxyu0V5ljZ2-P38ZNmGfWP8XXQWXVTZ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1EVxyu0V5ljZ2-P38ZNmGfWP8XXQWXVTZ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/nyanatmr_la.jpg" class="img-fluid mb-5">
+
+                    <!-- ညနက်မှာလထွက်ခြင်း —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1QldsWoVXLYJLZwQO_gH9aoad4l1fYiaB/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1QldsWoVXLYJLZwQO_gH9aoad4l1fYiaB"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/nyimalayyal_soeyainmital.jpg" class="img-fluid mb-5">
+
+                    <!-- ညီမလေးရယ်စိုးရိမ်မိတယ် —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1y-_KGFxCgtGafId80ivHM0alToanbNkM/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1y-_KGFxCgtGafId80ivHM0alToanbNkM"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mone_mahuu.jpg" class="img-fluid mb-5">
+
+                    <!-- မုန်း၍မဟူ —  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1O9YGPoyrTP0-bGnVyhmppWy7BU0zTT5a/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1O9YGPoyrTP0-bGnVyhmppWy7BU0zTT5a"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/saigone.jpg" class="img-fluid mb-5">
+
+                    <!-- ဆိုင်ဂုံ — မောင်ထွန်းသူ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/14stWMptOlKP2hlW08qxjX0adndYViv-R/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=14stWMptOlKP2hlW08qxjX0adndYViv-R"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/panmyainglal.jpg" class="img-fluid mb-5">
+
+                    <!-- ပန်းမြိုင်လယ်ကဥယျာဉ်များ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1zuvpT3OMP66VM2Jdx4wyveMREIJVj5g4/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1zuvpT3OMP66VM2Jdx4wyveMREIJVj5g4"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="poetry">
+                    <img src="images/ponepywthu.jpg" class="img-fluid mb-5">
+
+                    <!-- ပုံပြောသူ — အောင်ချိမ့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/17PMm1D8krhBl5CCWKHpgE0uPI6FR0-aj/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=17PMm1D8krhBl5CCWKHpgE0uPI6FR0-aj"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="poetry">
+                    <img src="images/ganawin_mama.jpg" class="img-fluid mb-5">
+
+                    <!-- ဂန္ဓဝင်မမ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1B0K4V8yGTBkaK_PexrcWFppYNBS2aZRi/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1B0K4V8yGTBkaK_PexrcWFppYNBS2aZRi"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/The_Guys_of_Yangon.jpg" class="img-fluid mb-5">
+
+                    <!-- TheGaysOfYangon -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1TUsICRnrlfHld2ZPZPjf_VTtQnOUPHuY/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1TUsICRnrlfHld2ZPZPjf_VTtQnOUPHuY"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/matheinshin.jpg" class="img-fluid mb-5">
+
+                    <!-- မသိန်းရှင်ဆီပိုပေးပါ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1LnqhF7UboZxXOHDO2h29pVZ8ytuhA-RZ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1LnqhF7UboZxXOHDO2h29pVZ8ytuhA-RZ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/maryarbone.jpg" class="img-fluid mb-5">
+
+                    <!-- မာယာဘုံ — မြသန်းတင့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1mMUuXgrhNYk9HJW_5834kAAGQtlEyEjf/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1mMUuXgrhNYk9HJW_5834kAAGQtlEyEjf"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/laylwintthu.jpg" class="img-fluid mb-5">
+
+                    <!-- လေလွင့်သူ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1KjVTjPeArgI-Ij01qwIMkIzBomcZ7zhL/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1KjVTjPeArgI-Ij01qwIMkIzBomcZ7zhL/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/chitlohsatr_nrtal.jpg" class="img-fluid mb-5">
+
+                    <!-- ချစ်လိုစတာနာတယ် — အကြည်တော် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1VAl04MjcrFDYwxby_ukEu4eYOfzs-_jJ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1VAl04MjcrFDYwxby_ukEu4eYOfzs-_jJ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/laminko_chungwatch.jpg" class="img-fluid mb-5">
+
+                    <!-- လမင်းကိုထရံပေါက်မှချောင်းကြည့်ခြင်း — မြသန်းတင့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1foxyy2BwoyVDjTDSizqmH1_4KWe0Uod9/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1foxyy2BwoyVDjTDSizqmH1_4KWe0Uod9"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/noon.jpg" class="img-fluid mb-5">
+
+                    <!-- နွံ — မယ်လွင့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1NJBepvdzbUY3LxNPpd3vGmDgVA8an8kY/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1NJBepvdzbUY3LxNPpd3vGmDgVA8an8kY"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/myaw_talintlint.jpg" class="img-fluid mb-5">
+
+                    <!-- မျှော်တလင့်လင့် — ရွှေဥဒေါင်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1PRKoS1aXWfbX9cIvDd3BCLhFeY93OJyo/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1PRKoS1aXWfbX9cIvDd3BCLhFeY93OJyo"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/karma_kyan.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကာမသိဒ္ဓိကျမ်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/17Pa3CaDuizImPCI1KICvdr7dsoy097tT/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=17Pa3CaDuizImPCI1KICvdr7dsoy097tT"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/karma_tanar.jpg" class="img-fluid mb-5">
+
+                    <!-- ကာမတနှာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/10T11DBpT_BDbT5PnBkHczP7Kalg2WxuK/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=10T11DBpT_BDbT5PnBkHczP7Kalg2WxuK"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/trama_myar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- မက္ကဇင်ပါပီရဲ့ထရော်မာများ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1e5j1-Fo4GQZff8oBt8wy5ORtTg8c3ox9/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1e5j1-Fo4GQZff8oBt8wy5ORtTg8c3ox9"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/life_anupyinnyar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ဘဝနေနည်းအနုပညာ — မြသန်းတင့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/12g3TcNfB-TPayF3t-W_1n1sO098-hVAo/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=12g3TcNfB-TPayF3t-W_1n1sO098-hVAo"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/aungmyin_king.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- အောင်မြင်ခြင်း၏ဘုရင် — ပီမိုးနင်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Aqf9a8dOvaKEzgQEGciYfPFYHw9AB0QP/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Aqf9a8dOvaKEzgQEGciYfPFYHw9AB0QP"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/sait_pyinnyar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- စိတ်ပညာ — ပီမိုးနင်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1fE0NU3LByjNEjpMkDSr8_5howIjiPtaB/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1fE0NU3LByjNEjpMkDSr8_5howIjiPtaB"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/ai_use.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- AIကိုလက်တွေ့ဘဝမှာအသုံးချခြင်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1kwlemLpxB_1L78cqDddmqpn5pIH6jTUG/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1kwlemLpxB_1L78cqDddmqpn5pIH6jTUG"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/pyihtaungsu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ပြည်ထောင်စုစစ်စစ်မူ 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/159GNCPFtD4uilmObNQDY8g4Hnrwxx_Kx/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=159GNCPFtD4uilmObNQDY8g4Hnrwxx_Kx"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/myanmar_history.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- တိုဗမာအစည်းအရုံးသမိုင်း 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1u7jfsFzeWsjf_zXkJblq6Gk2echjnRIl/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1u7jfsFzeWsjf_zXkJblq6Gk2echjnRIl"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/shweoudown_1thattr.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- တစ်သက်တာမှတ်တမ်း — ရွှေဥဒေါင်း 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1wHE8HMeoFvrBY7jSXntzC5EKTrNtjIr8/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1wHE8HMeoFvrBY7jSXntzC5EKTrNtjIr8"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/nayathu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- နရသူ 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1BqQY7ie9KCQ7H6IVw8Je3-7v3_UPqcGj/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1BqQY7ie9KCQ7H6IVw8Je3-7v3_UPqcGj"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/thukyun_makhanp.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- သူ့ကျွန်မခံပြီ — တက္ကသိုလ်ဘုန်းနိုင် 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1cZxZRQuFuCh0ef8fjQ1IoRnpePfDNxLm/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1cZxZRQuFuCh0ef8fjQ1IoRnpePfDNxLm"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/mashwehtar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- တပြည်သူမရွှေထား 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1zNS9jM973NJgW3vdwUXRgpCZCWSToW8z/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1zNS9jM973NJgW3vdwUXRgpCZCWSToW8z"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/ngayesotr_jonaelr.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ငရဲဆိုတာ ဂျိုနဲ့လား — ဦးနု 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1so9tCqejav8FxO2ou7iKxVzlwZKLIW9N/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1so9tCqejav8FxO2ou7iKxVzlwZKLIW9N"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/hninkaythayar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- နှင်းကေသရာချစ်တဲ့သူရဲကောင်း — ချစ်ဦးညို  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1OqSv8BkDkuR5fsN1MYaVMus8_7SRWd4h/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1OqSv8BkDkuR5fsN1MYaVMus8_7SRWd4h"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/mequeen.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ငါဘုရင်မ — သျှင်မ  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1CsPQu3WbEEh1NxThLTjOZevedHcfzSUx/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1CsPQu3WbEEh1NxThLTjOZevedHcfzSUx"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fantasy">
+                    <img src="images/fanbottle.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ဖန်ပုလင်းထဲကအသဲကွဲပုစဉ်းပျံ — လင်းခါး  -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1wwprsR7vw4FOPPo5CtRRetPi554MEjeC/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1wwprsR7vw4FOPPo5CtRRetPi554MEjeC"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="poetry">
+                    <img src="images/athalswal.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- အသဲစွဲကဗျာဆရာ — အောင်ချိမ့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1mYmywtHoHpsloEtfhW3s0hzQNb0tmX-H/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1mYmywtHoHpsloEtfhW3s0hzQNb0tmX-H"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/mg's_khayyar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- အဓိပတိလမ်းထက်က မောင့်ခြေရာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1_NmFPjpmkfFaBIlPNqNCJfBH9nD0z7sB/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1_NmFPjpmkfFaBIlPNqNCJfBH9nD0z7sB"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/rain.jpg" class="img-fluid mb-5">
+
+                    <!-- မိုးတွေရွာမှဖြင့်လျှင်ကွယ် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1sFWJbCWT2IdLlAxFBKLpFQuL5oQ_91lm/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1sFWJbCWT2IdLlAxFBKLpFQuL5oQ_91lm"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/tankuu_wind.jpg" class="img-fluid mb-5">
+
+                    <!-- တန်ခူးလေနဲ့လျောတော့သည် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1augPjWNRXAxGx4NYWS8b2gjdzNR40KmG/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1augPjWNRXAxGx4NYWS8b2gjdzNR40KmG"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/amattaya.jpg" class="img-fluid mb-5">
+
+                    <!-- အမှတ်တရ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Aqy98v0wpN3ukQBm5GVxJylV7XYX1kJ_/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Aqy98v0wpN3ukQBm5GVxJylV7XYX1kJ_"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/she.jpg" class="img-fluid mb-5">
+
+                    <!-- သူမ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/11rPY-2_WBLd1ROdy3VN_B6aPX36Bc4pd/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=11rPY-2_WBLd1ROdy3VN_B6aPX36Bc4pd"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/shwemoethae.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ရွှေမိုးသည်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1oaAc-9vVEh4OXZgY0FWjSgbpfi5a0P6A/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1oaAc-9vVEh4OXZgY0FWjSgbpfi5a0P6A"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/nwaykanaoo.jpg" class="img-fluid mb-5">
+
+                    <!-- နွေကန္တာဦး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/11VEAjPXRFkZfSanBhYfa_JFjuCFJicQc/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=11VEAjPXRFkZfSanBhYfa_JFjuCFJicQc"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="romance">
+                    <img src="images/unbrella.jpg" class="img-fluid mb-5">
+
+                    <!-- ထီးလေးမိုးပေးပါ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1uj2bm5Ea1m2pzie-LQyyFGC3R2uqmFZl/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1uj2bm5Ea1m2pzie-LQyyFGC3R2uqmFZl"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/tearworld.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- မျက်ရည်လောကရဲ့ ဟိုဘက်မှာ — တက္ကသိုလ်ဘုန်းနိုင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1NohuwfcxqnjPZhJo38j9BV41OxOt3dhC/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1NohuwfcxqnjPZhJo38j9BV41OxOt3dhC"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/yoema_tear.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ရိုးမပေါ်ကျတဲ့ မျက်ရည် — တင်ညွှန့် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/16FgwmBBL0kwmhzAeBqrgpod3TiQ8bikO/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=16FgwmBBL0kwmhzAeBqrgpod3TiQ8bikO"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/thukha_city.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- သုခမြိုတော် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1_1eTtluQ1iWBTBs51uct6XTX4Dw0hYJJ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1_1eTtluQ1iWBTBs51uct6XTX4Dw0hYJJ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/htetmyat_chomya.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ထက်မြတ်တဲ့ဓားသွားပေါ်က ချိုမြတဲ့ပျားရည်စက် — ညီပုလေး -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1UwjA_IpFVk7n4-hy2AKEh5ThTBeeiqlN/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1UwjA_IpFVk7n4-hy2AKEh5ThTBeeiqlN"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/kankyamar_mayone.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကံကြမ္မာကိုမယုံကြည်ကြသူများ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Z2OC3n3n51JFIPeG96R14n2gIs6TvelN/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Z2OC3n3n51JFIPeG96R14n2gIs6TvelN"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/yaythayi.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ရေသေအိုင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1rLMWjCOqdvzUGqATyJqmB5rLiDSSIqsY/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1rLMWjCOqdvzUGqATyJqmB5rLiDSSIqsY"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/mytree.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကျွန်မ၏သစ်ပင် -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1Zlo-Q8cni4rFV_CoRP7aNYw8UE3Aq98Z/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1Zlo-Q8cni4rFV_CoRP7aNYw8UE3Aq98Z"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/mahuuyrr.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- မဟူရာမေတ္တာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1zjCkqXbHbgJegOHW696NWXv2Q6ftMTOQ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1zjCkqXbHbgJegOHW696NWXv2Q6ftMTOQ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="fiction">
+                    <img src="images/jhawthu.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ဂျီဟောသူ — မစန္ဒာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/106ROHm0Gf_MGeToUOp3CFQQA4LgeAwGc/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=106ROHm0Gf_MGeToUOp3CFQQA4LgeAwGc"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/pawliyrnar.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ပေါ်လီယာနာ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1noX7RHVXgmo6lkFKx00SY6gTJOGOdTDJ/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1noX7RHVXgmo6lkFKx00SY6gTJOGOdTDJ"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/lankwl_nosad.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- လမ်းခွဲမှာ ဝမ်းနည်းစရာမလိုပါ — အရှင်ဇဝန -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1yEaWzV2zcQBFG-9D3cuq4Uyc5LcUcrru/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1yEaWzV2zcQBFG-9D3cuq4Uyc5LcUcrru"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/men_read.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ယောကျာ်းတွေဖတ်ဖို -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1CFpABlU0UlpH9v2brr4Slh_Qp5MkPZud/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1CFpABlU0UlpH9v2brr4Slh_Qp5MkPZud"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/28year_womnen.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ၂၈ နှစ်ရှိပြီဖြစ်တဲ့ မိန်းမတစ်ယောက် — နုနုရည်အင်းဝ -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1xAHi15dA1TOhdGzQFzW2amp3zc272B3S/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1xAHi15dA1TOhdGzQFzW2amp3zc272B3S"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="self">
+                    <img src="images/mybody_girl.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ကျွန်မကိုယ်ထဲက ကျွန်မ — ဝင်းငြိမ်း -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1J0PL3wx0FN4zYXfyMfJui3WnXB0oSQil/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1J0PL3wx0FN4zYXfyMfJui3WnXB0oSQil"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/ava_s12.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- AVA 1 -->
+                    <!-- Read Online -->
+                    <a href=""
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=159GNCPFtD4uilmObNQDY8g4Hnrwxx_Kx"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/mateta_bala.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- မိတ္တဗလတီကာ — ဦးနု 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/16UH4JhtIW7tIYCB5G4_5pA1Bf_7pObcq/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=16UH4JhtIW7tIYCB5G4_5pA1Bf_7pObcq"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/princesinthe_darkness.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- Princes in the Darkness 1990 — ခက်ဇော် 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1RGjibZXdxGsR8fjpuRP3Bt4P2X6aXYSl/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1RGjibZXdxGsR8fjpuRP3Bt4P2X6aXYSl"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/4foot_tawlanyay.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ခြေလေးချောင်းတော်လှန်ရေး — သခင်ဘသောင်း 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/1EnYFrhrqbesspU8TjTqfaipkVNQQqAp0/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=1EnYFrhrqbesspU8TjTqfaipkVNQQqAp0"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+
+                <div class="col-lg-3 col-md-4 col-6 book card position-relative shadow" data-category="history">
+                    <img src="images/yaynathr_khinkhingyi.jpg" class="img-fluid mb-5 custom_img">
+
+                    <!-- ရေနံသာခင်ခင်ကြီး — မောင်သိန်းဆိုင် 1 -->
+                    <!-- Read Online -->
+                    <a href="https://drive.google.com/file/d/16B9YZCswilQaNAlFkKUuCUukHrKj_F2l/view?usp=drive_link"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-book-open"></i>
+                        Read Online
+                    </a>
+
+                    <!-- Download -->
+
+                    <a href="https://drive.google.com/uc?export=download&id=16B9YZCswilQaNAlFkKUuCUukHrKj_F2l"
+                        class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                        <i class="fas fa-download"></i>
+                        Download
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--end category  -->
+
+    <!-- start footer -->
+    <footer class="footer footer_bg_color fg-white mt-12">
+        <div class="container py-12">
+            <div class="row justify-content-center align-items-start">
+                <div class="col-12 md:col-4">
+                    <img src="images/logo1.png" alt="" class="logo">
+                    <h4 class="text-uppercase mb-5">Reading Corner</h4>
+                    <p>A Quiet place for every book lover.
+                    </p>
+                    <div>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-facebook-f me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-tiktok me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-telegram me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-youtube me-3 icon_hover"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 md:col-4">
+                    <h4 class="mb-5">Quick Links</h4>
+                    <div>
+                        <a href="./index.html" class="footer_nav_item mb-3 d-block text-decoration-none">Home</a>
+                        <a href="./index.html#libary"
+                            class="footer_nav_item mb-3 d-block text-decoration-none">Library</a>
+                        <a href="#category" class="footer_nav_item mb-3 d-block text-decoration-none">Categories</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Book Reviews</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">About</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Contact</a>
+
+
+                    </div>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <h4 class="mb-5">Contact Us</h4>
+                    <p class="footer_nav_item mb-3"><i class="fa-solid fa-location-dot me-2"></i>Mandalay,Myanmar</p>
+                    <a href="tel:09768777235" class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-phone-volume me-2"></i> +959768777235</a>
+                    <a href="mailto:kyawzinaung01tech@gmail.com"
+                        class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-envelope me-2"></i> nandark2028@gmail.com</a>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center footer_nav_item pt-5">
+                CopyRight <i class="fa-regular fa-copyright"></i> 2026 <strong>Rina</strong>. All Rights Resurved.
+                <br><span>Made with &hearts; by Nandar</span>
+            </p>
+        </div>
+    </footer>
+    <!-- end footer -->
+
+
+    <script src="https://code.jquery.com/jquery-4.1.0.min.js"
+        integrity="sha256-hjRvPkFLO1JGZFMXGrzdpG6TlsHDyjp4PQeqLWRcMzk=" crossorigin="anonymous"></script>
+
+
+    <script>
+
+        $(document).ready(function () {
+
+            let buttons = $('[data-filter]');
+            let books = $('.book');
+
+            buttons.click(function () {
+
+                let category = $(this).data('filter');
+
+                buttons.removeClass('active');
+                $(this).addClass('active');
+
+                books.each(function () {
+
+                    let bookCategory = $(this).data('category');
+
+                    if (category === 'all' || category === bookCategory) {
+
+                        $(this).show();
+
+                    } else {
+
+                        $(this).hide();
+
+                    }
+
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>

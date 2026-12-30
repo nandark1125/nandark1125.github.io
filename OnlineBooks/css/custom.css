@@ -1,0 +1,263 @@
+
+@font-face {
+    font-family: "BlackItalic";
+    src: url(../font/Merriweather_24pt-BlackItalic.ttf);
+}
+
+*{
+    font-family: "BlackItalic";
+}
+
+/* start Nav Bar */
+.logo{
+    width: 65px;
+    height: 65px;
+}
+
+.bg_color{
+    background-color: #A8B99A;
+}
+
+.navbar_size{
+    padding: 5px 20px;
+    min-height: 65px;
+}
+/* end nav bar */
+
+/* start Libary */
+.card_img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+}
+
+.libary:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+
+}
+
+.recommend_img{
+
+    width: 100%;
+    height: 200px;
+    object-fit:cover;
+}
+
+.recommend_hr{
+    width: 250px;
+    height: 2px;
+    border: none;
+    background-color:#344e41;
+}
+
+
+/* end libary */
+
+
+/* start category */
+
+.left_underline{
+    width: 80px;
+    height: 4px;
+    background-color: #ff3137;
+}
+.category_img{
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    filter: brightness(60%);
+}
+.category_card:hover .category_img{
+    transform: scale(0.1);
+    transition-duration: .6s;
+}
+.category_card:hover{
+    transform: translateY(-5px);
+    transition-duration: .3s;
+}
+/* end category */
+
+/* start popular book */
+.card-img-top{
+     width: 100%;
+    height: 300px;
+    object-fit: contain;
+
+}
+
+.service_card:hover .card-img-top{
+    transform: scale(1.1);
+    transition-duration: .6s;
+}
+
+.service_card:hover{
+    transform: translateY(-5px);
+    transition-duration: .3s;
+}
+
+.popular_hr{
+    width: 200px;
+    height: 2px;
+    background-color: #344e41;
+    border: none;
+    align-items: center;
+    margin: 10px auto;
+}
+
+/* end popular book */
+
+/* start category */
+
+.book:hover {
+     transform: translateY(-5px);
+    transition-duration: .3s;
+}
+
+.custom_img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.category_hr{
+    width: 200px;
+    height: 2px;
+    background-color:#344e41 ;
+    border: none;
+
+}
+
+/* end category */
+
+/* start footer */
+.footer_bg_color{
+    background-color: #344e41;
+}
+.footer{
+    margin-top: 100px;
+}
+.footer_nav_item{
+    color: rgb(171, 169, 169);
+}
+
+.icon_hover:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+/* end footer */
+
+/* start contact */
+
+.contact{
+     background-color: #F5F0E7;
+    color: #493D31;
+
+}
+
+.contact_hr{
+    width: 150px;
+    height: 2px;
+    background-color: #344e41;
+    border: none;
+    align-items: center;
+    margin: 10px auto;
+}
+
+.contact_hr2{
+    background-color: #344e41;
+    height: 2px;
+}
+
+.contact_hr3{
+    background-color: #344e41;
+    height: 2px;
+    width: 200px;
+    margin: 10px auto;
+}
+
+.contact_info{
+    width: fit-content;
+    margin: auto;
+    text-align: left;
+}
+
+.contact_info a{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact_info p{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contact_info i{
+    width: 25px;
+    text-align: center;
+}
+
+/* end contact */
+
+/* start about */
+
+.about_img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-section {
+    background-color: #F5F0E7;
+    color: #493D31;
+}
+
+.about-section h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-section h3 {
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: black;
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+.offer-box {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.offer-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.philosophy {
+    background: #E9DFD0;
+    border-radius: 15px;
+}
+/* end about */
+
+/* start review */
+
+.review_hr{
+    height: 2px;
+    background-color: #344e41;
+}
+/* end review */
+
+
+            
+        

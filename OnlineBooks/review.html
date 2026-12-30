@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Reading Corner</title>
+
+    <link rel="icon" href="images/logo1.png">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+    <!-- icon -->
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <script src="fontawesome/js/all.min.js"></script>
+
+
+    <!-- categories -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+
+    <!-- partner plugin -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+</head>
+
+<body>
+
+    <!-- start Nav Bar -->
+
+    <nav class="navbar lg:navbar-expand bg-1 fg-white bg_color navbar_size sticky-top" id="home">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo1.png" alt class="logo fluid ms-12">
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarDrawer">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">
+                        Reading Corner
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav lg:ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover page_active" aria-current="page"
+                                href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page"
+                                href="./index.html#libary">Library</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./category.html">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./review.html">Book Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+    <!-- end Nav Bar -->
+
+    <section class="about-section py-12">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>My Thoughts On Books</h2>
+                <p>Just My Opinion :: These reviews reflect my personal thoughts and opinions on the books I've read.
+                </p>
+            </div> <br>
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/pawliyrnar.jpg" class="img-fluid rounded about_img ms-12 mb-6"
+                        alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/1noX7RHVXgmo6lkFKx00SY6gTJOGOdTDJ/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=1noX7RHVXgmo6lkFKx00SY6gTJOGOdTDJ"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>ပေါ်လီယာနာ (Pollyanna)</h3>
+                    <h4>စာရေးသူ – ထင်လင်း (ဘာသာပြန်)</h4> <br>
+                    <p>
+                        ပေါ်လီယာနာဆိုတဲ့ မိန်းကလေးလေးရဲ့ ဘဝအပေါ် အကောင်းမြင်တတ်တဲ့စိတ်ထားနဲ့ ပျော်ရွှင်မှုကို
+                        ရှာဖွေတတ်တဲ့ အလေ့အကျင့်လေးတွေက ဒီစာအုပ်ရဲ့ အဓိကဆွဲဆောင်မှုပါပဲ။
+
+                        ဘဝမှာ ကိုယ်မလိုချင်တဲ့အရာတွေ၊ စိတ်ပျက်စရာတွေနဲ့ အခက်အခဲတွေ အမြဲရှိနေတတ်ပေမဲ့ အဲဒီအရာတွေကြားထဲကနေ
+                        ပျော်ရွှင်စရာလေးတွေကို ရှာဖွေတတ်ဖို့ သင်ခန်းစာပေးထားတဲ့ ဝတ္ထုလေးတစ်အုပ်ပါ။
+
+                        ဒီစာအုပ်ကို ဖတ်ပြီးတဲ့အခါ ပျော်ရွှင်မှုဆိုတာ အရာအားလုံးပြည့်စုံနေမှ ရရှိတာမဟုတ်ဘဲ
+                        ကိုယ့်ရဲ့အမြင်နဲ့ စိတ်နေစိတ်ထားပေါ်မှာလည်း မူတည်နေတယ်ဆိုတာကို တွေးမိစေပါတယ်။
+
+                        ကိုယ်ပိုင်အမြင်
+
+                        ဖတ်ရှုရင်း စိတ်ကြည်နူးစရာကောင်းသလို ဘဝကို အကောင်းမြင်တဲ့ဘက်ကနေ ပြန်လည်တွေးတောမိစေတဲ့
+                        စာအုပ်လေးတစ်အုပ်ပါ။ စိတ်ပင်ပန်းနေတဲ့အချိန်မျိုးမှာ ဖတ်ကြည့်သင့်တဲ့ စာအုပ်လေးလို့
+                        ညွှန်းချင်ပါတယ်။
+                    </p>
+
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/matheinshin.jpg" class="img-fluid rounded about_img ms-12 mb-6"
+                        alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/1LnqhF7UboZxXOHDO2h29pVZ8ytuhA-RZ/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=1LnqhF7UboZxXOHDO2h29pVZ8ytuhA-RZ"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>မသိန်းရှင်ဆီပိုပေးပါ</h3>
+                    <h4>စာရေးသူ – နိုင်ဝင်းဆွေ</h4> <br>
+                    <p>
+
+
+                        ဒီဝတ္ထုလေးဟာ လူ့ဘဝရဲ့ ခံစားချက်များ၊ ချစ်ခြင်းမေတ္တာနဲ့ လူသားတို့ရဲ့ စိတ်သဘောထားများကို
+                        ပြန်လည်တွေးတောမိစေတဲ့ စာပေလက်ရာတစ်ခုဖြစ်ပါတယ်။
+
+                        ဇာတ်လမ်းကို ဖတ်ရှုရင်း ဇာတ်ကောင်တွေရဲ့ ခံစားချက်တွေကို ကိုယ်တိုင်လိုက်ပါခံစားမိစေပြီး လူ့ဘဝမှာ
+                        တစ်ခါတစ်ရံ မျှော်လင့်ချက်၊ နားလည်မှုနဲ့ သံယောဇဉ်တို့ဟာ ဘယ်လောက်အရေးကြီးတယ်ဆိုတာကို
+                        ဆင်ခြင်မိစေပါတယ်။
+
+                        ကျွန်မအတွက်တော့ ဖတ်ရှုပြီးနောက် စိတ်ထဲမှာ ခံစားချက်တစ်ခုခု ကျန်ရစ်စေတဲ့
+                        ဝတ္ထုလေးတစ်အုပ်ဖြစ်ပါတယ်။
+
+
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/she.jpg" class="img-fluid rounded about_img ms-12 mb-6" alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/11rPY-2_WBLd1ROdy3VN_B6aPX36Bc4pd/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=11rPY-2_WBLd1ROdy3VN_B6aPX36Bc4pd"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>သူမ</h3>
+                    <h4>စာရေးသူ – ဂျာနယ်ကျော်မမလေး</h4> <br>
+                    <p>
+
+
+                        “သူမ” ဝတ္ထုသည် အမျိုးသမီးတစ်ဦး၏ ဘဝ၊ စိတ်ဓာတ်နှင့် လူ့အသိုင်းအဝိုင်းအတွင်း ရင်ဆိုင်ရသော
+                        အခြေအနေများကို ထင်ဟပ်စေသည့် စာပေလက်ရာတစ်ခုဖြစ်သည်။
+
+                        ဒီဝတ္ထုကို ဖတ်ရှုရင်း အမျိုးသမီးတစ်ဦး၏ တန်ဖိုးဆိုသည်မှာ အခြားသူများ၏ သတ်မှတ်ချက်များအပေါ်တွင်သာ
+                        မူတည်နေခြင်းမဟုတ်ဘဲ ကိုယ်ပိုင်အတွေးအခေါ်၊ ခံယူချက်နှင့် ရပ်တည်ချက်များကလည်း အရေးကြီးကြောင်း
+                        တွေးတောမိစေသည်။
+
+                        စာရေးသူ၏ ရေးသားဟန်သည် ဖတ်ရှုသူကို ဇာတ်လမ်းအတွင်း စိတ်ဝင်စားစွာ လိုက်ပါစေပြီး အမျိုးသမီးတို့၏
+                        ဘဝနှင့် လူ့အဖွဲ့အစည်းအတွင်းရှိ အမြင်များကို ပြန်လည်ဆင်ခြင်မိစေသည်။
+
+                        ကျွန်မအမြင်အရ “သူမ” သည် ဖတ်ပြီးသွားသည့်တိုင် အမျိုးသမီးတစ်ဦး၏ ကိုယ်ပိုင်တန်ဖိုးနှင့်
+                        ဘဝရပ်တည်မှုအကြောင်းကို ဆက်လက်တွေးတောစရာ ပေးနိုင်သည့် ဝတ္ထုကောင်းတစ်ပုဒ်ဖြစ်သည်။
+
+
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/mone_mahuu.jpg" class="img-fluid rounded about_img ms-12 mb-6"
+                        alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/1O9YGPoyrTP0-bGnVyhmppWy7BU0zTT5a/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=1O9YGPoyrTP0-bGnVyhmppWy7BU0zTT5a"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>မုန်း၍မဟူ</h3>
+                    <h4>စာရေးသူ – ဂျာနယ်ကျော်မမလေး</h4> <br>
+                    <p>
+
+                        ဒီဝတ္ထုဟာ လူတန်းစားမတူညီတဲ့ လူသားတွေရဲ့ ဘဝအခြေအနေ၊ ရုန်းကန်မှုနဲ့ ရှင်သန်ရေးအတွက်
+                        ကြိုးစားအားထုတ်မှုတွေကို ထင်ဟပ်ဖော်ပြထားတဲ့ ဝတ္ထုတစ်ပုဒ်ဖြစ်ပါတယ်။
+
+                        ဇာတ်ကောင်တစ်ဦးချင်းစီရဲ့ မတူညီတဲ့ နောက်ခံဘဝနဲ့ အခက်အခဲတွေကို ဖတ်ရှုရင်း လူတစ်ယောက်ရဲ့ ဘဝဆိုတာ
+                        အမြဲတမ်းလွယ်ကူချောမွေ့နေတာမဟုတ်ဘဲ ကိုယ်စီကိုယ်ငှ ရင်ဆိုင်ကျော်ဖြတ်ရတဲ့ အခြေအနေတွေ ရှိကြောင်း
+                        သိမြင်မိစေပါတယ်။
+
+                        ဒီဝတ္ထုရဲ့ အနှစ်သာရကတော့ ဘဝမှာ ဘယ်လောက်ပဲ အခက်အခဲတွေ ကြုံတွေ့ရပါစေ ရှေ့ဆက်လျှောက်လှမ်းဖို့
+                        သတ္တိနဲ့ စိတ်ဓာတ်ခိုင်မာမှုတွေ လိုအပ်တယ်ဆိုတဲ့ အတွေးကို ပေးစွမ်းနိုင်ခြင်းပါပဲ။
+
+                        ကျွန်မအမြင်အရ ဒီစာအုပ်ဟာ ဇာတ်လမ်းတစ်ပုဒ်ကို ဖတ်ရှုရုံသာမက လူ့ဘဝရဲ့ အမှန်တရားတွေနဲ့
+                        လူမှုဘဝအခြေအနေတွေကိုပါ နားလည်စေတဲ့ စာပေလက်ရာကောင်းတစ်ခုဖြစ်ပါတယ်။
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/dartoung.jpg" class="img-fluid rounded about_img ms-12 mb-6" alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/1iAY2nWmohDGxeO6JYZonF8JJbImByiRj/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=1iAY2nWmohDGxeO6JYZonF8JJbImByiRj"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>ဓားတောင်ကိုကျော်၍ မီးပင်လယ်ကို ဖြတ်မည်</h3>
+                    <h4>စာရေးသူ – မြသန်းတင့်</h4> <br>
+                    <p>
+
+                        ဒီဝတ္ထုဟာ လူတန်းစားမတူညီတဲ့ လူသားတွေရဲ့ ဘဝအခြေအနေ၊ ရုန်းကန်မှုနဲ့ ရှင်သန်ရေးအတွက်
+                        ကြိုးစားအားထုတ်မှုတွေကို ထင်ဟပ်ဖော်ပြထားတဲ့ ဝတ္ထုတစ်ပုဒ်ဖြစ်ပါတယ်။
+
+                        ဇာတ်ကောင်တစ်ဦးချင်းစီရဲ့ မတူညီတဲ့ နောက်ခံဘဝနဲ့ အခက်အခဲတွေကို ဖတ်ရှုရင်း လူတစ်ယောက်ရဲ့ ဘဝဆိုတာ
+                        အမြဲတမ်းလွယ်ကူချောမွေ့နေတာမဟုတ်ဘဲ ကိုယ်စီကိုယ်ငှ ရင်ဆိုင်ကျော်ဖြတ်ရတဲ့ အခြေအနေတွေ ရှိကြောင်း
+                        သိမြင်မိစေပါတယ်။
+
+                        ဒီဝတ္ထုရဲ့ အနှစ်သာရကတော့ ဘဝမှာ ဘယ်လောက်ပဲ အခက်အခဲတွေ ကြုံတွေ့ရပါစေ ရှေ့ဆက်လျှောက်လှမ်းဖို့
+                        သတ္တိနဲ့ စိတ်ဓာတ်ခိုင်မာမှုတွေ လိုအပ်တယ်ဆိုတဲ့ အတွေးကို ပေးစွမ်းနိုင်ခြင်းပါပဲ။
+
+                        ကျွန်မအမြင်အရ ဒီစာအုပ်ဟာ ဇာတ်လမ်းတစ်ပုဒ်ကို ဖတ်ရှုရုံသာမက လူ့ဘဝရဲ့ အမှန်တရားတွေနဲ့
+                        လူမှုဘဝအခြေအနေတွေကိုပါ နားလည်စေတဲ့ စာပေလက်ရာကောင်းတစ်ခုဖြစ်ပါတယ်။
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/blood.jpg" class="img-fluid rounded about_img ms-12 mb-6" alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/1sE-6njBg90mhMgCUIrtM5ZWBIBMBMyk9/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=1sE-6njBg90mhMgCUIrtM5ZWBIBMBMyk9"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>သွေး</h3>
+                    <h4>စာရေးသူ - ဂျာနယ်ကျော်မမလေး</h4> <br>
+                    <p>
+
+                        ဒီဝတ္ထုသည် သွေးသားတော်စပ်မှုဆိုသည့် အဓိပ္ပာယ်ကိုသာမက စစ်ပွဲတစ်ခုကြောင့် လူသားတို့၏ဘဝတွင်
+                        ဖြစ်ပေါ်လာနိုင်သည့် ဆုံးရှုံးမှုများနှင့် ခံစားချက်များကိုပါ ထင်ဟပ်စေသော ဝတ္ထုတစ်ပုဒ်ဖြစ်သည်။
+                        ဒီဝတ္ထုရဲ့ စိတ်ဝင်စားဖွယ်ကောင်းတဲ့အချက်က မတူညီတဲ့ နိုင်ငံ၊ ယဉ်ကျေးမှုနဲ့
+                        နောက်ခံအခြေအနေတွေကြားမှာ သွေးသားရင်းချာဆက်နွယ်မှုကို ရှာဖွေတည်ဆောက်ဖို့ ကြိုးစားကြပုံကို
+                        ဖော်ပြထားခြင်းဖြစ်သည်။
+                        စာဖတ်သူအနေနဲ့ မိသားစုဆိုတာ ဘယ်လောက်အရေးကြီးသလဲ၊ စစ်ပွဲရဲ့အကျိုးဆက်တွေက လူသားတွေအပေါ် ဘယ်လောက်အထိ
+                        သက်ရောက်နိုင်သလဲဆိုတာကို ပြန်လည်တွေးတောမိစေတဲ့ စာအုပ်တစ်အုပ်ဖြစ်ပါတယ်။နဲ့
+                        လူမှုဘဝအခြေအနေတွေကိုပါ နားလည်စေတဲ့ စာပေလက်ရာကောင်းတစ်ခုဖြစ်ပါတယ်။
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+
+            <!-- Pollyyarnar -->
+            <div class="row align-items-center mb-5">
+                <div class="md:col-3">
+                    <img src="images/mama.jpg" class="img-fluid rounded about_img ms-12 mb-6" alt="Reading Corner">
+                    <div>
+                        <!-- Read Online -->
+                        <a href="https://drive.google.com/file/d/12U6_ztmD8SLXRF_caeaL8MxK7Y-ycm_2/view?usp=drive_link"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-book-open"></i>
+                            Read Online
+                        </a>
+
+                        <!-- Download -->
+
+                        <a href="https://drive.google.com/uc?export=download&id=12U6_ztmD8SLXRF_caeaL8MxK7Y-ycm_2"
+                            class="text-decoration-none btn-outline theme-inverse btn-sm rounded-pill mx-2 px-4 mb-3">
+                            <i class="fas fa-download"></i>
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+                <div class="md:col-9 ">
+                    <h3>မမ</h3>
+                    <h4>စာရေးသူ - မြသန်းတင့်</h4> <br>
+                    <p>
+
+                        "မမ" ဝတ္ထုသည် အချစ်ဆိုသည့်အရာတစ်ခုတည်းကိုသာ ဖော်ပြထားခြင်းမဟုတ်ဘဲ လူတစ်ယောက်၏ ရွေးချယ်မှုများ၊
+                        ဆုံးဖြတ်ချက်များနှင့် ထိုဆုံးဖြတ်ချက်များ၏ နောက်ဆက်တွဲအကျိုးဆက်များကိုပါ နက်နက်ရှိုင်းရှိုင်း
+                        တွေးတောစေသော ဝတ္ထုတစ်ပုဒ်ဖြစ်သည်။
+                        ဒီဝတ္ထုကို ဖတ်ရှုရာမှာ အချစ်နှင့် တာဝန်ယူမှု၊ ကိုယ်ပိုင်ပျော်ရွှင်မှုနှင့် မိသားစုဘဝတို့ကြားက
+                        ပဋိပက္ခတွေကို စဉ်းစားမိစေပါတယ်။ လူတစ်ယောက်ရဲ့ ဆုံးဖြတ်ချက်တစ်ခုဟာ ကိုယ့်ဘဝတစ်ခုတည်းအပေါ်သာမက
+                        ကိုယ့်ပတ်ဝန်းကျင်က လူတွေအပေါ်မှာပါ သက်ရောက်မှုရှိနိုင်တယ်ဆိုတာကို မြင်တွေ့ရပါတယ်။
+                        ဒီဝတ္ထုရဲ့ စိတ်ဝင်စားစရာကောင်းတဲ့အချက်က ဇာတ်ကောင်တွေရဲ့ စိတ်ခံစားချက်နဲ့ လူ့သဘာဝကို
+                        ရှုထောင့်အမျိုးမျိုးကနေ စဉ်းစားနိုင်စေတာပါပဲ။
+                    </p>
+                </div>
+            </div>
+            <hr class="review_hr"> <br> <br>
+
+
+
+
+
+
+
+
+        </div>
+    </section>
+
+
+
+    <!-- start footer -->
+    <footer class="footer footer_bg_color fg-white mt-12">
+        <div class="container py-12">
+            <div class="row justify-content-center align-items-start">
+                <div class="col-12 md:col-4">
+                    <img src="images/logo1.png" alt="" class="logo">
+                    <h4 class="text-uppercase mb-5">Reading Corner</h4>
+                    <p>A Quiet place for every book lover.
+                    </p>
+                    <div>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-facebook-f me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-tiktok me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-telegram me-3 icon_hover"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-youtube me-3 icon_hover"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-12 md:col-4">
+                    <h4 class="mb-5">Quick Links</h4>
+                    <div>
+                        <a href="#home" class="footer_nav_item mb-3 d-block text-decoration-none">Home</a>
+                        <a href="#libary" class="footer_nav_item mb-3 d-block text-decoration-none">Library</a>
+                        <a href="./category.html"
+                            class="footer_nav_item mb-3 d-block text-decoration-none">Categories</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Book Reviews</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">About</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Contact</a>
+
+
+                    </div>
+                </div>
+
+                <div class="col-12 md:col-4">
+                    <h4 class="mb-5">Contact Us</h4>
+                    <p class="footer_nav_item mb-3"><i class="fa-solid fa-location-dot me-2"></i>Mandalay,Myanmar</p>
+                    <a href="tel:09768777235" class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-phone-volume me-2"></i> +959768777235</a>
+                    <a href="mailto:kyawzinaung01tech@gmail.com"
+                        class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-envelope me-2"></i> nandark2028@gmail.com</a>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center footer_nav_item pt-5">
+                CopyRight <i class="fa-regular fa-copyright"></i> 2026 <strong>Rina</strong>. All Rights Resurved.
+                <br><span>Made with &hearts; by Nandar</span>
+            </p>
+        </div>
+    </footer>
+    <!-- end footer -->
+
+
+
+
+</body>
+
+</html>

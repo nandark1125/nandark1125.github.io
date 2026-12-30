@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Reading Corner</title>
+
+    <link rel="icon" href="images/logo1.png">
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+        crossorigin="anonymous"></script>
+
+    <!-- icon -->
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <script src="fontawesome/js/all.min.js"></script>
+
+
+    <!-- categories -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+
+    <!-- partner plugin -->
+    <script src="https://code.jquery.com/jquery-2.2.0.min.js" type="text/javascript"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.js"></script>
+
+    <script src="js/custom.js"></script>
+</head>
+
+<body>
+
+    <!-- start Nav Bar -->
+
+    <nav class="navbar lg:navbar-expand bg-1 fg-white bg_color navbar_size sticky-top" id="home">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo1.png" alt class="logo fluid ms-12">
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarDrawer">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarDrawerLabel">
+                        Reading Corner
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="nav navbar-nav lg:ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover page_active" aria-current="page"
+                                href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page"
+                                href="./index.html#libary">Library</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./category.html">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./review.html">Book Reviews</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="./about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-4 nav_hover" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+    <!-- end Nav Bar -->
+
+    <!-- start contact -->
+
+    <section class=" contact">
+        <div class="container">
+
+            <h2 class="text-center fw-bold">Get In Touch</h2>
+            <hr class="contact_hr"><br>
+            <h5 class="text-center">We'd love to hear from you.</h5>
+            <p class="text-center">Have a question or suggestion? Feel free to contact us.</p> <br>
+            <hr class="contact_hr2"><br>
+
+            <div class="row justify-content-center align-items-center text-center">
+
+                <!-- Left Side -->
+                <div class="col-12 md:col-6 ">
+                    <h4 class="text-uppercase mb-3">Contact Information</h4>
+                    <hr class="contact_hr3">
+                    <p class="mb-5">We welcome your questions, suggestions, and feedback. If there's a book you'd love to read but can't find in our library, feel free to let us know. We'd be happy to hear your recommendations and make your reading experience more enjoyable.</p> <br>
+
+                    <div class="contact_info">
+                    <a href="tel:09768777235" class=" mb-3 d-block text-decoration-none fg-black"><i
+                            class="fa-solid fa-phone-volume me-2"></i> +959768777235</a>
+
+                    <a href="mailto:kyawzinaung01tech@gmail.com"
+                        class=" mb-3 d-block text-decoration-none fg-black"><i
+                            class="fa-solid fa-envelope me-2"></i> nandark2028@gmail.com</a>
+
+                    <p class=" mb-3 fg-black"><i class="fa-solid fa-location-dot me-2"></i>Mandalay,Myanmar</p>
+                    </div>
+ 
+
+                </div>
+
+                <!-- Right Side -->
+                <div class="col-12 md:col-6">
+                    <div class="row">
+                        <div class="col-12 md:offset-2 md:col-12 lg:offset-3 lg:col-6">
+
+                            <form action="">
+
+                                <div class="mb-5">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" name="name" id="name" class="form-control" placeholder="Enter Your Name">
+
+                                </div>
+
+                                <div class="mb-5">
+                                    <label for="Email" class="form-label">Email</label>
+                                    <input type="text" name="Email" id="Email" class="form-control" placeholder="Enter Your Email">
+
+                                </div>
+
+                                <div class="mb-5">
+                                    <label for="Phone" class="form-label">Phone</label>
+                                    <input type="number" name="Phone" id="Phone" class="form-control" placeholder="Enter Your Phone">
+
+                                </div>
+
+
+                                <div class="mb-5">
+                                    <label for="address" class="form-label">Message</label>
+                                    <textarea name="address" id="address" class="form-control" placeholder="Enter A Message"></textarea>
+
+                                </div>
+
+                                <button class="btn-solid theme-success float-end">Submit</button>
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+    </section>
+    <!-- end contact -->
+
+    <!-- start footer -->
+        <footer class="footer footer_bg_color fg-white ">
+            <div class="container py-12">
+                <div class="row justify-content-center align-items-start">
+                    <div class="col-12 md:col-4">
+                        <img src="images/logo1.png" alt="" class="logo">
+                        <h4 class="text-uppercase mb-5">Reading Corner</h4>
+                        <p>A Quiet place for every book lover.
+                        </p>
+                        <div>
+                            <a href="" class="fg-white text-decoration-none fs-lg">
+                                <i class="fa-brands fa-facebook-f me-3 icon_hover"></i>
+                            </a>
+                            <a href="" class="fg-white text-decoration-none fs-lg">
+                                <i class="fa-brands fa-tiktok me-3 icon_hover"></i>
+                            </a>
+                            <a href="" class="fg-white text-decoration-none fs-lg">
+                                <i class="fa-brands fa-telegram me-3 icon_hover"></i>
+                            </a>
+                            <a href="" class="fg-white text-decoration-none fs-lg">
+                                <i class="fa-brands fa-youtube me-3 icon_hover"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-12 md:col-4">
+                        <h4 class="mb-5">Quick Links</h4>
+                        <div>
+                            <a href="#home" class="footer_nav_item mb-3 d-block text-decoration-none">Home</a>
+                            <a href="#libary" class="footer_nav_item mb-3 d-block text-decoration-none">Library</a>
+                            <a href="./category.html" class="footer_nav_item mb-3 d-block text-decoration-none">Categories</a>
+                            <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Book Reviews</a>
+                            <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">About</a>
+                            <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Contact</a>
+                            
+
+                        </div>
+                    </div>
+                    
+                    <div class="col-12 md:col-4">
+                        <h4 class="mb-5">Contact Us</h4>
+                        <p class="footer_nav_item mb-3"><i class="fa-solid fa-location-dot me-2"></i>Mandalay,Myanmar</p>
+                        <a href="tel:09768777235" class="footer_nav_item mb-3 d-block text-decoration-none"><i class="fa-solid fa-phone-volume me-2"></i> +959768777235</a>
+                        <a href="mailto:kyawzinaung01tech@gmail.com" class="footer_nav_item mb-3 d-block text-decoration-none"><i class="fa-solid fa-envelope me-2"></i> nandark2028@gmail.com</a>
+                    </div>
+                </div>
+                <hr>
+                <p class="text-center footer_nav_item pt-5">
+                    CopyRight <i class="fa-regular fa-copyright"></i> 2026 <strong>Rina</strong>. All Rights Resurved.
+                    <br><span>Made with &hearts; by Nandar</span>
+                </p>
+            </div>
+        </footer>
+     <!-- end footer -->
+
+
+
+
+</body>
+
+</html>
